@@ -13,17 +13,16 @@ and a top rank of 12th globally for the 3x3 Rubik's Cube.
 
 ## Academic Stuff
 
-I recently earned my MS in Computer Science with my
+I earned my MS in Computer Science with my
 thesis titled "Dynamic Structure Adaptation for Communities of Learning Machines".
-In my work, I investigated knowledge propagation in networked learning systems,
+My research investigated knowledge propagation in networked learning systems,
 and developed several dynamic optimization methods to accelerate the average learning
 rate of agents in a network.
 
 ## Professional Stuff
 
-Now, I'm a Software Engineer at the
-Johns Hopkins University Applied Physics Laboratory, where I work on
-machine learning research for automated biological threat
+Now, I'm a Software Engineer at [Anduril Industries](https://www.anduril.com/), where I'm building out infrastructure for distributed networking, fleet management, and high-fidelity simulation for robotic mission autonomy at scale.
+Previously, my work at the Johns Hopkins University Applied Physics Laboratory included ML research for automated biological threat
 assessment and full stack software engineering with Angular, Java, and Kotlin.
 
 Some of the tools I've used include:
